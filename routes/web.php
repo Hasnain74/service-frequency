@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 
 Route::get('/', function () {
-    return Inertia::render('Welcome');
+    return Inertia::render('App');
 })->name('home');
 
 Route::post('/frequency', [ServiceFrequencyController::class, 'store']);
